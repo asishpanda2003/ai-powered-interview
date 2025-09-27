@@ -52,7 +52,7 @@ To run this project locally, follow these steps:
 
 ### **2\. Clone the Repository**
 
-git clone \[https://github.com/your-username/ai-interview-assistant.git\](https://github.com/your-username/ai-interview-assistant.git)  
+git clone https://github.com/asishpanda2003/ai-powered-interview  
 cd ai-interview-assistant
 
 ### **3\. Install Dependencies**
